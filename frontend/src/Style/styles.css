@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  --maroon: #7d1f2d;
+  --deep-maroon: #48131c;
+  --gold: #c89a3c;
+  --amber: #f2cf84;
+  --cream: #fff7ea;
+  --ivory: #fffdf7;
+  --ink: #241617;
+  --muted: #725f5d;
+  --line: rgba(125, 31, 45, 0.16);
+  --shadow: 0 22px 55px rgba(72, 19, 28, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(242, 207, 132, 0.22), transparent 28rem),
+    linear-gradient(180deg, var(--ivory) 0%, #fff3df 48%, #fff9ef 100%);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  line-height: 0.98;
+}
+
+h1 {
+  max-width: 10ch;
+  margin-top: 1rem;
+  font-size: clamp(4rem, 12vw, 9rem);
+}
+
+h2 {
+  color: var(--deep-maroon);
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+}
+
+h3 {
+  color: var(--deep-maroon);
+  font-size: 1.75rem;
+}
+
+.section {
+  padding: clamp(4rem, 8vw, 7rem) clamp(1rem, 5vw, 4rem);
+}
+
+.section-heading {
+  width: min(830px, 100%);
+  margin-bottom: clamp(1.8rem, 4vw, 3rem);
+}
+
+.section-kicker,
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3.15rem;
+  padding: 0 1.35rem;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 900;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn.primary {
+  color: var(--deep-maroon);
+  background: linear-gradient(135deg, #ffe2a1, var(--gold));
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.24);
+}
+
+.btn.secondary {
+  color: white;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(10px);
+}
+
+.reveal {
+  animation: reveal-up 700ms ease both;
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 430px) {
+  .section {
+    padding-inline: 0.85rem;
+  }
+}

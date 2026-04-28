@@ -1,0 +1,41 @@
+.booking-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.86fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+  background:
+    linear-gradient(rgba(72, 19, 28, 0.9), rgba(72, 19, 28, 0.82)),
+    url("https://images.pexels.com/photos/33417235/pexels-photo-33417235.jpeg?auto=compress&cs=tinysrgb&w=1800") center/cover fixed;
+  color: white;
+}
+
+.booking-section h2,
+.booking-section .section-kicker {
+  color: var(--amber);
+}
+
+.booking-copy p {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 1.04rem;
+  line-height: 1.85;
+}
+
+.whatsapp-link {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 0.55rem;
+  min-height: 3rem;
+  margin-top: 1.5rem;
+  padding: 0 1rem;
+  color: #123b25;
+  background: #cff4dd;
+  border-radius: 999px;
+  font-weight: 900;
+}
+
+@media (max-width: 1050px) {
+  .booking-section {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,97 @@
+.hero {
+  position: relative;
+  min-height: calc(100vh - 4.5rem);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(5rem, 9vw, 8rem) clamp(1rem, 6vw, 5rem) 6.5rem;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(50, 8, 16, 0.88), rgba(73, 18, 27, 0.54), rgba(72, 19, 28, 0.22)),
+    url("https://images.pexels.com/photos/33417236/pexels-photo-33417236.jpeg?auto=compress&cs=tinysrgb&w=1800") center 46% / cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 25% 25%, rgba(255, 210, 120, 0.28), transparent 18rem),
+    linear-gradient(180deg, transparent 70%, rgba(72, 19, 28, 0.42));
+}
+
+.hero-content {
+  position: relative;
+  width: min(720px, 100%);
+}
+
+.tagline {
+  margin: 1rem 0 0;
+  color: var(--amber);
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  font-weight: 800;
+}
+
+.hero-copy {
+  max-width: 650px;
+  margin: 1.25rem 0 0;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.8;
+}
+
+.hero-actions,
+.hero-badges {
+  display: flex;
+  align-items: center;
+}
+
+.hero-actions {
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.hero-badges {
+  position: absolute;
+  right: clamp(1rem, 6vw, 4rem);
+  bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  max-width: min(520px, calc(100% - 2rem));
+}
+
+.hero-badges span {
+  padding: 0.68rem 0.9rem;
+  color: #fff8e8;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  backdrop-filter: blur(12px);
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 88vh;
+    padding: 5rem 1rem 7.5rem;
+    background-position: 58% center;
+  }
+
+  h1 {
+    font-size: clamp(3.8rem, 18vw, 5.3rem);
+  }
+
+  .hero-badges {
+    right: 1rem;
+    left: 1rem;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 430px) {
+  .hero-actions .btn {
+    width: 100%;
+  }
+}

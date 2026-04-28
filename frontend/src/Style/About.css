@@ -1,0 +1,44 @@
+.split-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.86fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.section-copy p {
+  color: var(--muted);
+  font-size: 1.04rem;
+  line-height: 1.85;
+}
+
+.about-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+.about-panel div {
+  padding: 1.45rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.about-panel strong {
+  display: block;
+  color: var(--maroon);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 3.2rem;
+  line-height: 1;
+}
+
+.about-panel span {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+@media (max-width: 1050px) {
+  .split-section {
+    grid-template-columns: 1fr;
+  }
+}

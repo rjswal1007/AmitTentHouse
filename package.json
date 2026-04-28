@@ -1,0 +1,20 @@
+{
+  "name": "amit-tent-house",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "build": "npm run build --workspace frontend",
+    "start": "concurrently -k \"npm run start --workspace backend\" \"npm run dev --workspace frontend\"",
+    "start:prod": "npm run build && npm run start --workspace backend",
+    "backend": "npm run dev --workspace backend",
+    "frontend": "npm run dev --workspace frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

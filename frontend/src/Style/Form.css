@@ -1,0 +1,59 @@
+.form-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: rgba(255, 253, 247, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+label {
+  display: grid;
+  gap: 0.45rem;
+  color: var(--deep-maroon);
+  font-size: 0.9rem;
+  font-weight: 900;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.85rem 0.9rem;
+  color: var(--ink);
+  background: white;
+  border: 1px solid rgba(125, 31, 45, 0.2);
+  border-radius: 8px;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px rgba(200, 154, 60, 0.16);
+}
+
+.form-status {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--maroon);
+  font-weight: 900;
+}
+
+@media (max-width: 760px) {
+  .form-card {
+    grid-template-columns: 1fr;
+  }
+}
